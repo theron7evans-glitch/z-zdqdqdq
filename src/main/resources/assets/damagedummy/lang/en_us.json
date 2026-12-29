@@ -1,0 +1,13 @@
+{
+  "entity.damagedummy.damage_dummy": "Damage Dummy",
+  "item.damagedummy.damage_dummy": "Damage Dummy",
+  "damagedummy.stats.health": "HP: %s / %s",
+  "damagedummy.stats.hearts": "Hearts: %s",
+  "damagedummy.stats.last": "Last: %s (raw %s)",
+  "damagedummy.stats.total": "Total: %s",
+  "damagedummy.stats.hits": "Hits: %s  Blocked: %s",
+  "damagedummy.stats.armor": "Armor: %s  Tough: %s",
+  "damagedummy.button.heal": "Heal",
+  "damagedummy.button.reset": "Reset",
+  "damagedummy.command.none": "No dummy targeted or nearby."
+}

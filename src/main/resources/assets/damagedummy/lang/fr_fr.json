@@ -1,0 +1,13 @@
+{
+  "entity.damagedummy.damage_dummy": "Mannequin de dégâts",
+  "item.damagedummy.damage_dummy": "Mannequin de dégâts",
+  "damagedummy.stats.health": "PV : %s / %s",
+  "damagedummy.stats.hearts": "Cœurs : %s",
+  "damagedummy.stats.last": "Dernier : %s (brut %s)",
+  "damagedummy.stats.total": "Total : %s",
+  "damagedummy.stats.hits": "Coups : %s  Bloqués : %s",
+  "damagedummy.stats.armor": "Armure : %s  Robust. : %s",
+  "damagedummy.button.heal": "Soigner",
+  "damagedummy.button.reset": "Réinit.",
+  "damagedummy.command.none": "Aucun mannequin visé ou proche."
+}
